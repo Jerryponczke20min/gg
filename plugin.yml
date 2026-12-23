@@ -1,0 +1,9 @@
+name: Sklep
+version: '1.0'
+main: pl.sklep.SklepPlugin
+api-version: '1.21.4'
+depend: [Vault]
+commands:
+  sklep: { description: Sklep za kase i za czas }
+permissions:
+  sklep.admin: { default: op }
